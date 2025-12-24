@@ -1,7 +1,7 @@
 {
   "name": "forms",
   "version": "1.0.0",
-  "main": "index.ts",
+  "main": "expo-router/entry",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
@@ -9,13 +9,28 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "@react-native-community/datetimepicker": "8.4.4",
+    "@react-native-picker/picker": "2.11.1",
     "expo": "~54.0.30",
+    "expo-checkbox": "~5.0.8",
+    "expo-constants": "~18.0.12",
+    "expo-linking": "~8.0.11",
+    "expo-router": "~6.0.21",
     "expo-status-bar": "~3.0.9",
+    "prop-types": "^15.8.1",
     "react": "19.1.0",
-    "react-native": "0.81.5"
+    "react-dom": "19.1.0",
+    "react-hook-form": "^7.69.0",
+    "react-native": "0.81.5",
+    "react-native-modal-datetime-picker": "^18.0.0",
+    "react-native-picker-select": "^9.3.1",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0",
+    "zod": "^4.2.1"
   },
   "devDependencies": {
-    "@types/react": "~19.1.0",
+    "@types/react": "19.1.0",
     "typescript": "~5.9.2"
   },
   "private": true
